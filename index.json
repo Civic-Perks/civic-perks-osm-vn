@@ -1,0 +1,183 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "VN",
+  "name": "Vietnam"
+ },
+ "at": "2026-12-09T12:45:06Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 209730,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 10434,
+   "bytes": 899722,
+   "south": 7.8914,
+   "north": 10.1206
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 11272,
+   "bytes": 899758,
+   "south": 10.1209,
+   "north": 10.3898
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 10127,
+   "bytes": 899854,
+   "south": 10.3897,
+   "north": 10.6757
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 10688,
+   "bytes": 899774,
+   "south": 10.6756,
+   "north": 10.7626
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 10790,
+   "bytes": 899769,
+   "south": 10.7625,
+   "north": 10.7927
+  },
+  {
+   "file": "places/part-0006.json",
+   "count": 10413,
+   "bytes": 899740,
+   "south": 10.7926,
+   "north": 10.8559
+  },
+  {
+   "file": "places/part-0007.json",
+   "count": 10173,
+   "bytes": 899802,
+   "south": 10.8558,
+   "north": 10.9727
+  },
+  {
+   "file": "places/part-0008.json",
+   "count": 9297,
+   "bytes": 899723,
+   "south": 10.9726,
+   "north": 11.6621
+  },
+  {
+   "file": "places/part-0009.json",
+   "count": 11388,
+   "bytes": 899823,
+   "south": 11.6623,
+   "north": 12.5003
+  },
+  {
+   "file": "places/part-0010.json",
+   "count": 10882,
+   "bytes": 899810,
+   "south": 12.5005,
+   "north": 15.3523
+  },
+  {
+   "file": "places/part-0011.json",
+   "count": 11761,
+   "bytes": 899755,
+   "south": 15.3523,
+   "north": 16.0722
+  },
+  {
+   "file": "places/part-0012.json",
+   "count": 11499,
+   "bytes": 899808,
+   "south": 16.0722,
+   "north": 18.9687
+  },
+  {
+   "file": "places/part-0013.json",
+   "count": 10373,
+   "bytes": 899844,
+   "south": 18.9694,
+   "north": 20.813
+  },
+  {
+   "file": "places/part-0014.json",
+   "count": 10582,
+   "bytes": 899776,
+   "south": 20.813,
+   "north": 20.955
+  },
+  {
+   "file": "places/part-0015.json",
+   "count": 10173,
+   "bytes": 899810,
+   "south": 20.9549,
+   "north": 21.0045
+  },
+  {
+   "file": "places/part-0016.json",
+   "count": 10610,
+   "bytes": 899831,
+   "south": 21.0044,
+   "north": 21.0311
+  },
+  {
+   "file": "places/part-0017.json",
+   "count": 10798,
+   "bytes": 899737,
+   "south": 21.031,
+   "north": 21.0623
+  },
+  {
+   "file": "places/part-0018.json",
+   "count": 9562,
+   "bytes": 899817,
+   "south": 21.0622,
+   "north": 21.1726
+  },
+  {
+   "file": "places/part-0019.json",
+   "count": 10107,
+   "bytes": 899748,
+   "south": 21.1725,
+   "north": 21.6495
+  },
+  {
+   "file": "places/part-0020.json",
+   "count": 8801,
+   "bytes": 676615,
+   "south": 21.6497,
+   "north": 23.3826
+  }
+ ],
+ "bytes": 17772516,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 22639,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 11769,
+    "bytes": 899790,
+    "south": 7.8918,
+    "north": 13.0786
+   },
+   {
+    "file": "cities/part-0002.json",
+    "count": 10870,
+    "bytes": 828424,
+    "south": 13.0789,
+    "north": 23.3711
+   }
+  ],
+  "bytes": 1728214
+ },
+ "repository": "civic-perks-osm-vn",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 0
+}
