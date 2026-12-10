@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":21.32,"west":106.25,"north":21.33,"east":106.26},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4485879191",21.32589,106.25331,"","amenity/community_centre"],["way/627750556",21.32913,106.25074,"Petrolimex","amenity/fuel"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":13.57,"west":108.09,"north":13.58,"east":108.1},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4401009395",13.57702,108.09986,"PV Oil","amenity/fuel"],["node/13760335501",13.57728,108.09992,"","amenity/charging_station"]]}
